@@ -5,6 +5,6 @@
 
 [Backend](https://github.com/Central-University-IT/FAQ-2025/wiki/Backend)
 
-Frontend
+[Frontend](https://github.com/Central-University-IT/FAQ-2025/wiki/Frontend)
 
-Mobile
+[Mobile](https://github.com/Central-University-IT/FAQ-2025/wiki/Mobile)
